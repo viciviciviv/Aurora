@@ -1,0 +1,34 @@
+{
+  "rooms": [
+    {
+      "description": "Компактный одноместный с видом на город",
+      "id": 1,
+      "price": 3500.0,
+      "type": "SINGLE"
+    },
+    {
+      "description": "Одноместный с рабочим столом",
+      "id": 2,
+      "price": 3800.0,
+      "type": "SINGLE"
+    },
+    {
+      "description": "Двухместный с кроватью queen-size",
+      "id": 3,
+      "price": 5200.0,
+      "type": "DOUBLE"
+    },
+    {
+      "description": "Двухместный с балконом",
+      "id": 4,
+      "price": 5600.0,
+      "type": "DOUBLE"
+    },
+    {
+      "description": "Люкс с гостиной зоной и премиум-удобствами",
+      "id": 5,
+      "price": 9800.0,
+      "type": "SUITE"
+    }
+  ]
+}

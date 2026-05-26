@@ -1,0 +1,10 @@
+build/
+cmake-build-*/
+out/
+.vscode/
+.idea/
+*.user
+*.swp
+data/invoice_*.txt
+.DS_Store
+imgui.ini
