@@ -1,3 +1,19 @@
 {
-  "bookings": []
+  "bookings": [
+    {
+      "checkIn": {
+        "day": 1,
+        "month": 6,
+        "year": 2026
+      },
+      "checkOut": {
+        "day": 20,
+        "month": 6,
+        "year": 2026
+      },
+      "client": "2",
+      "id": 1,
+      "roomId": 5
+    }
+  ]
 }
